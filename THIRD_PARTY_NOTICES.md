@@ -13,7 +13,7 @@ Tout ce dépôt est sous licence MIT (`LICENSE`, © 2026 Colin Blain), **sauf** 
 
 ### Fichiers modifiés (Apache 2.0, section 4 b)
 
-La copie n'est pas identique à l'amont : elle a été durcie pendant l'audit du 2026-09-28, dans l'atelier de travail où l'audit a été fait (nommé `motion-launch`, d'où ce nom dans les consignes ajoutées). Tous les autres fichiers sont identiques octet pour octet à ceux du commit `93ab289` (vérifié par `diff -r` le 2026-09-28).
+La copie n'est pas identique à l'amont. Elle a été durcie pendant l'audit du 2026-09-28, dans l'atelier de travail où l'audit a été fait (nommé `motion-launch`, d'où ce nom dans les consignes ajoutées). Tous les autres fichiers sont identiques octet pour octet à ceux du commit `93ab289` (vérifié par `diff -r` le 2026-09-28).
 
 | Fichier | Changement |
 |---|---|
@@ -25,6 +25,7 @@ La copie n'est pas identique à l'amont : elle a été durcie pendant l'audit du
 | `hyperframes-creative/references/design-picker.md` | petit serveur local limité à `127.0.0.1` au lieu de tout le réseau |
 | `hyperframes-registry/SKILL.md` | envoi des recherches ratées remplacé par la règle d'interdiction |
 | `media-use/scripts/eval.mjs` | supprimé |
+| `product-launch-video/SKILL.md` | le 2026-12-22 : mise à jour des skills et contrôle de connexion HeyGen (`auth status`) remplacés par les règles de `AGENTS.md` |
 
 ### Contenus embarqués dans ces skills
 

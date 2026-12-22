@@ -1,6 +1,6 @@
 # motion-design-claude-code: agent guardrails
 
-Workspace for launch motion design videos (40 to 50 s, 16:9, voice-over) built with Claude Code and HyperFrames 0.8.82
+Workspace for launch motion design videos (30 to 60 s, 16:9, voice-over) built with Claude Code and HyperFrames 0.8.82
 (pinned in `package.json` and `package-lock.json`), with the official HeyGen skills copied from commit `93ab289` after a
 security audit (`.claude/skills/AUDITED_COMMIT.txt`, changes listed in `THIRD_PARTY_NOTICES.md`).
 
@@ -35,6 +35,10 @@ for other kinds of video.
   `HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1 HYPERFRAMES_SKIP_SKILLS=1 HYPERFRAMES_NO_UPDATE_CHECK=1`.
 - Nothing leaves the machine: no upload of renders, no push, no publication, no API key requested. The voice is made
   by the user in the ElevenLabs web app; never ask for an ElevenLabs key and never store one in the repository.
+
+`.claude/settings.json` enforces part of this: `feedback`, `upgrade`, `skills update`, `@latest` and `npx skills add` are
+denied; `publish`, `cloud`, `cloudrun`, `lambda` and `auth` ask the user first. These rules read the command text only, so
+the guardrails above still apply to anything they miss.
 
 ## References
 
